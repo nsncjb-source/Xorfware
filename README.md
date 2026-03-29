@@ -1,0 +1,5 @@
+# Xorfware
+
+DO NOT COPY
+
+USE AT YOUR OWN RISK
